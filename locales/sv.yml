@@ -5,3 +5,17 @@
 # https://translate.discourse.org/
 
 sv:
+  table_of_contents: Innehållsförteckning
+  insert_table_of_contents: Infoga innehållsförteckning
+  jump_bottom: Hoppa till slutet
+  toggle_toc:
+    show_timeline: Tidslinje
+    show_toc: Innehåll
+  theme_metadata:
+    settings:
+      minimum_trust_level_to_create_TOC: Lägsta förtroendenivå som en användare måste ha för att se knappen för innehållsförteckningen i inläggsredigeraren
+      composer_toc_text: Text som visas högst upp i förhandsgranskningen i inläggsredigeraren för att visa att ämnet kommer att få en innehållsförteckning
+      auto_TOC_categories: Aktivera automatiskt innehållsförteckningen för ämnen i dessa kategorier
+      auto_TOC_tags: Aktivera automatiskt innehållsförteckningen för ämnen med dessa taggar
+      TOC_min_heading: Minsta antal rubriker ett ämne måste ha för att innehållsförteckningen ska visas
+      enable_TOC_for_replies: Tillåt innehållsförteckningar i svar. Innehållsförteckningar i svar påverkas inte av inställningarna <b>automatisk innehållsförteckning efter tagg</b> och <b>automatisk innehållsförteckning efter kategori</b> utan måste infogas manuellt.
