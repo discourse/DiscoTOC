@@ -34,13 +34,13 @@ export default class TocProcessor extends Service {
 
   checkPostforTOC(topic) {
     this.hasTOC = false;
-    if (
-      this.isValidTopic(topic) &&
-      this.shouldDisplayToc(this.getCurrentPost(topic))
-    ) {
-      const content = this.getCurrentPost(topic).cooked;
+    // the current post may not be loaded yet, e.g. when navigating
+    // directly to a post number via /t/slug/id/post_number
+    const post = this.isValidTopic(topic) ? this.getCurrentPost(topic) : null;
+    if (post && this.shouldDisplayToc(post)) {
+      const content = post.cooked;
       if (this.containsTocMarkup(content) || this.autoTOC(topic)) {
-        this.processPostContent(content, this.getCurrentPost(topic).id);
+        this.processPostContent(content, post.id);
       }
     }
     this.setOverlayVisible(false);
